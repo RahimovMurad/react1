@@ -1,24 +1,34 @@
-import logo from './logo.svg';
+import 'bootstrap/dist/css/bootstrap.min.css';
+import { Container, Row, Col } from 'reactstrap';
+
+import Sidebar from './components/Sidebar';
+import Topbar from './components/Topbar';
+import MainContent from './components/MainContent';
 import './App.css';
 
+
 function App() {
+
+  const title = "Bootstrap Sidebar";
+  const heading = "Reactstrap";
+  const subtitle = "Responsive Sidebar Template";
+
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
-    </div>
+    <Container fluid>
+      <Row>
+        <Col md="2">
+          <Sidebar title={title}/>
+        </Col>
+
+        <Col md="10">
+          <Topbar />
+          <MainContent
+            heading={heading}
+            subtitle={subtitle}
+          />
+        </Col>
+      </Row>
+    </Container>
   );
 }
 

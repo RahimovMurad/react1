@@ -1,38 +1,64 @@
-.App {
-  text-align: center;
+body {
+  background-color: #ececec;
+  margin: 0;
+  padding: 20px;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
-}
-
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
-}
-
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
+.sidebar {
+  background-color: #6f7de3;
   color: white;
+  min-height: 85vh;
+  padding: 25px;
+  border-radius: 0;
 }
 
-.App-link {
-  color: #61dafb;
+.sidebar h3 {
+  font-size: 35px;
+  margin-bottom: 30px;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+.sidebar hr {
+  border-color: rgba(255,255,255,0.3);
+}
+
+.menu {
+  list-style: none;
+  padding-left: 0;
+  margin-top: 25px;
+}
+
+.menu li {
+  padding: 10px 0;
+  font-size: 18px;
+}
+
+.menu li:hover {
+  padding-left: 10px;
+  transition: 0.3s;
+}
+
+.navbar-custom {
+  background: white;
+  padding: 15px;
+  border-radius: 5px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.08);
+  margin-bottom: 20px;
+}
+
+.content-card {
+  background: white;
+  border-radius: 10px;
+  padding: 50px;
+  min-height: 300px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.08);
+}
+
+.content-card h1 {
+  font-size: 70px;
+  font-weight: bold;
+}
+
+.content-card h3 {
+  font-size: 40px;
+  margin-top: 25px;
 }
